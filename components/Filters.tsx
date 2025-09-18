@@ -14,7 +14,7 @@ const Filters = () => {
             return;
         }
         setSelectedCategory(category);
-        router.setParams({filter: 'Category'});
+        router.setParams({filter: category});
     };
 
 

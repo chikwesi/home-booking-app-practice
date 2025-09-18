@@ -28,7 +28,7 @@ export const FeaturedCard = ({item: {image, rating, name, address, price}, onPre
 
                 <View className='flex flex-row items-center justify-between w-full'>
                     <Text className='text-xl font-rubik-extrabold text-white'>
-                        {price}
+                        ${price}
                     </Text>
                     <Image source={icons.heart} className='size-5'/>
                 </View>
@@ -48,7 +48,7 @@ export const Card = ({item: {image, rating, name, address, price}, onPress}: Pro
                 <Text className='text-xs font-rubik-bold text-primary-300 ml-0.5'>4.4</Text>
             </View>
 
-            <Image source={{uri: image}} className='w-full h-40 rounded-lg'/>
+            <Image source={{uri: image}} className='w-full h-28 rounded-lg'/>
 
             <View className='flex flex-col items-start mt-2'>
                 <Text className='text-base font-rubik-bold text-black-300'> {name}</Text>
@@ -58,7 +58,7 @@ export const Card = ({item: {image, rating, name, address, price}, onPress}: Pro
 
                 <View className='flex flex-row items-center justify-between mt-2 w-full'>
                     <Text className='text-base font-rubik-bold text-primary-300'>
-                        {price}
+                        ${price}
                     </Text>
                     <Image source={icons.heart} className='w-5 h-5 mr-2' tintColor="#191d31"/>
                 </View>

@@ -129,3 +129,14 @@ export async function getProperties({filter, query, limit}: { filter: string, qu
     }
 }
 
+export const getPropertyById = async ({id}: { id: string }) => {
+    try {
+        const result = await databases.getDocument(config.databaseId!, config.propertiesCollectionId!, id);
+        console.log(result);
+        return result;
+    } catch (e) {
+        console.error(e);
+        return null;
+    }
+}
+
